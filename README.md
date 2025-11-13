@@ -21,7 +21,7 @@ Este é o passo a passo para rodar o projeto em um novo computador (após clonar
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/SEU_USUARIO/SEU_PROJETO.git](https://github.com/SEU_USUARIO/SEU_PROJETO.git)
+    git clone https://github.com/bielgiglio/laravel-docker
     cd SEU_PROJETO
     ```
 
